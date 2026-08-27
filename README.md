@@ -1,8 +1,25 @@
 ﻿# 🎯 InterviewMate AI
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-muntasir--shawon.github.io%2FInterviewMate--AI-00f2fe?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muntasir-shawon.github.io/InterviewMate-AI/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Automated_Deploy-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Muntasir-Shawon/InterviewMate-AI/actions)
+[![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+
 An advanced, interactive **AI-powered Mock Interview Platform** built to help job seekers ace technical and behavioral interviews through **real-time voice conversation**, **interactive chat**, role-specific adaptive questions, and **ATS resume analysis**.
 
 Designed for software engineers, data scientists, product managers, and tech professionals preparing for top companies (Brain Station 23, BJIT, Pathao, bKash, TigerIT, Therap, SELISE, Enosis, and global remote engineering roles).
+
+---
+
+## 🌐 Live Links
+
+| Feature | Live URL |
+| :--- | :--- |
+| 🚀 **Live Production App** | [https://muntasir-shawon.github.io/InterviewMate-AI/](https://muntasir-shawon.github.io/InterviewMate-AI/) |
+| 🎙️ **Live Mock Interview Studio** | [https://muntasir-shawon.github.io/InterviewMate-AI/interview/](https://muntasir-shawon.github.io/InterviewMate-AI/interview/) |
+| 📄 **Live ATS CV Analyzer** | [https://muntasir-shawon.github.io/InterviewMate-AI/upload-cv/](https://muntasir-shawon.github.io/InterviewMate-AI/upload-cv/) |
+| 📊 **Live Candidate Dashboard** | [https://muntasir-shawon.github.io/InterviewMate-AI/dashboard/](https://muntasir-shawon.github.io/InterviewMate-AI/dashboard/) |
 
 ---
 
@@ -69,6 +86,9 @@ Designed for software engineers, data scientists, product managers, and tech pro
 
 ```text
 InterviewMate-AI/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml               # Automated GitHub Pages CI/CD workflow
 ├── backend/
 │   ├── app/
 │   │   ├── main.py                  # FastAPI server with CORS & routes
@@ -100,13 +120,14 @@ InterviewMate-AI/
 │   │       └── types.ts             # TypeScript definitions & job categories
 │   └── package.json
 │
+├── vercel.json                      # Zero-config Vercel deployment
 ├── requirements.txt
 └── README.md
 ```
 
 ---
 
-## ⚙️ Quickstart & Installation
+## ⚙️ Quickstart & Local Installation
 
 ### 1. Clone the Repository
 
@@ -172,10 +193,11 @@ Open `http://localhost:3000` in your browser.
 
 **Muntasir Shawon**  
 Computer Science & Engineering Graduate  
-GitHub: [https://github.com/Muntasir-Shawon](https://github.com/Muntasir-Shawon)
+GitHub: [https://github.com/Muntasir-Shawon](https://github.com/Muntasir-Shawon)  
+Live Site: [https://muntasir-shawon.github.io/InterviewMate-AI/](https://muntasir-shawon.github.io/InterviewMate-AI/)
 
 ---
 
 ## 📄 License
 
-This project is developed for educational, recruitment preparation, and portfolio purposes.
+This project is open-source and developed for educational, recruitment preparation, and portfolio purposes.
